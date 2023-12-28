@@ -17,26 +17,26 @@ mqtt:
   sensor:
     - name: "Battery voltage"
       unique_id: "ve_v"
-      state_topic: "vesync/state"
+      state_topic: "vesync/0/state"
       unit_of_measurement: "mV"
       device_class: "voltage"
       value_template: "{{ value_json.V }}"
     - name: "Solar power"
       unique_id: "ve_ppv"
-      state_topic: "vesync/state"
+      state_topic: "vesync/0/state"
       unit_of_measurement: "W"
       device_class: "power"
       value_template: "{{ value_json.PPV }}"
     - name: "Power generation today"
       unique_id: "ve_h20"
-      state_topic: "vesync/state"
+      state_topic: "vesync/0/state"
       unit_of_measurement: "kWh"
       device_class: "energy"
       value_template: "{{ value_json.H20 }}"
     - name: "Load state"
       unique_id: "ve_load"
-      state_topic: "vesync/state"
+      state_topic: "vesync/0/state"
       value_template: "{{ value_json.LOAD }}"
 ```
 
-There are many more fields, please refer [VE.Direct-Protocol-3.33.pdf](https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.33.pdf)
+Above example is for device connected in port-1. For port-2 the topic becomes `state_topic: "vesync/1/state"`. There are many more fields, please refer [VE.Direct-Protocol-3.33.pdf](https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.33.pdf)
