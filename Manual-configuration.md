@@ -39,4 +39,4 @@ mqtt:
       value_template: "{{ value_json.LOAD }}"
 ```
 
-Above example is for device connected to port-1. Use [MQTT Explorer](http://mqtt-explorer.com/) to inspect the topic `vesync` to figure out all the fields. Please refer [VE.Direct-Protocol-3.33.pdf](https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.33.pdf) for description and unit o fmeasurement.
+Above example is for device connected to port-1. Use [MQTT Explorer](http://mqtt-explorer.com/) to inspect the topic `vesync` to figure out all the fields. Please refer [VE.Direct-Protocol-3.33.pdf](https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.33.pdf) for description and unit of measurement.
