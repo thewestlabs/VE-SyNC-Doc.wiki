@@ -10,7 +10,7 @@
 
 ## Manually configuring MQTT
 
-If you do not use discovery in Home Assistant, follow these steps manually create entities in your `configuration.yaml`. 
+If you do not use discovery in Home Assistant, create entities manually in your `configuration.yaml`. 
 
 ```yaml
 mqtt:
@@ -39,4 +39,4 @@ mqtt:
       value_template: "{{ value_json.LOAD }}"
 ```
 
-Above example is for device connected in port-1. For port-2 the topic becomes `state_topic: "vesync/1/state"`. There are many more fields, please refer [VE.Direct-Protocol-3.33.pdf](https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.33.pdf)
+Above example is for device connected to port-1. Use [MQTT Explorer](http://mqtt-explorer.com/) to inspect the topic `vesync` to figure out all the fields. Please refer [VE.Direct-Protocol-3.33.pdf](https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.33.pdf) for description and unit o fmeasurement.
