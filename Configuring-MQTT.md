@@ -17,6 +17,7 @@ If you have turned on auto discovery, wait for a minute and you should be able t
 _**Notes:**_ 
 - Its recommended to use IP address instead of host name (ie, not `homeassistant.local`) as I've seen Pico W struggling to resolve host name.
 - If you are using multiple VE SyNC units, remember to give different MQTT topic names to the each unit (ex: vesync01, vesync02 etc).
+- If you do not see any expected entities, try running MQTT discovery again from the app.
 
 ### Manually configuring
 
