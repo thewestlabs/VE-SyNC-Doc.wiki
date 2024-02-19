@@ -4,8 +4,7 @@
 
 <img width="360" src="https://github.com/thewestlabs/VE-SyNC-Doc/assets/111796612/43f6d2a3-4e37-4966-a8fa-e97132586c32">
 
-Enter the API Key and System Id you have received while creating a PVOutput account. Free accounts has a cap of max one request per minute.
-
+Enter the API Key and System Id you have received while creating a PVOutput account. Each port should have its own system Id. Free accounts have a cap of max one request per minute.
 
 
 ### Next
