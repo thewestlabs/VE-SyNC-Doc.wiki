@@ -8,9 +8,10 @@ Enable the MQTT toggle button, enter your server address, client username and pa
 <img width="300" src="https://github.com/thewestlabs/VE-SyNC-Doc/assets/111796612/876bac6a-8691-41ea-9aec-d392f55c9944">
 </td>
 <td>
-<img width="500" src="https://github.com/thewestlabs/VE-SyNC-Doc/assets/111796612/0b2618d8-7e83-437e-8371-b3abad94591e">
+<img width="500" src="https://github.com/thewestlabs/VE-SyNC-Doc/assets/111796612/e7f9c927-0f87-443c-9b58-1258b7e2a252">
 </td>
 </tr></table>
+
 
 If you have turned on auto discovery, wait for a minute and you should be able to see the device in home assistant (Go to Settings > Devices > MQTT and look for Victron)
 
