@@ -5,7 +5,7 @@ VE SyNC is a compact WiFi adapter for Victron brand charge controllers. You can 
 
 ### Hardware
 
-* Fully assembled PCB with BSS138 logic level shifters and two VE.Direct JST-PH ports.
+* Fully assembled PCB with with ADUM1201 digital isolators and two VE.Direct JST-PH ports.
 * Onboard WiFi and BLE
 * Easily programmable Raspberry Pi Pico W with micropython
 
